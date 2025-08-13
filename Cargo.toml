@@ -22,3 +22,7 @@ path = "src/lib.rs"
 [[bin]]
 name = "slpz"
 path = "src/slpz.rs"
+
+[[bin]]
+name = "test_roundtrip"
+path = "src/test_roundtrip.rs"
